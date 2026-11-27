@@ -1,0 +1,16 @@
+@charset "utf-8";
+:root {
+  /* -------
+  color
+  -------- */
+  --color-black: #0f0f0f;
+  --color-white: #ffffff;
+  --color-gray: #d0d0d0;
+  --color-darkgray: #1a1a1a;
+  --color-required: #d94747;
+  /* --------
+  font-family
+  ---------- */
+  --font-family-Noto: "Noto Serif JP", serif;
+  --font-family-Lora: "Lora", serif;
+}
