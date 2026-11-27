@@ -125,6 +125,7 @@ main
   bottom: clamp(1.5rem, 1.14rem + 1.6vw, 2.5rem);
 }
 .page-title {
+  font-family: var(--font-family-Lora);
   font-size: clamp(1.625rem, 0.59rem + 4.6vw, 4.5rem);
   letter-spacing: 0.4em;
   margin-bottom: clamp(1.5rem, 1.32rem + 0.8vw, 2rem);
