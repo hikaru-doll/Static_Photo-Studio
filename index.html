@@ -9,7 +9,7 @@
       content="フォトグラファー山田太郎のウェブサイトです"
     />
     <meta name="robots" content="noindex, nofollow" />
-    <link rel="canonical" href="https://hikarudoll.xsrv.jp/yamada-taro/">
+    <link rel="canonical" href="https://hikarudoll.xsrv.jp/yamada-taro/" />
     <!--=== ogp ===-->
     <meta property="og:title" content="YAMADA TARO -photo studio-" />
     <meta property="og:site_name" content="YAMADA TARO -photo studio-" />
@@ -38,6 +38,12 @@
     <link rel="stylesheet" href="assets/css/reset.css" />
     <link rel="stylesheet" href="assets/css/variable.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <!--=== splide ===-->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
     <!-- === 構造化データ ===-->
     <!-- === GA4 ===-->
   </head>
@@ -178,69 +184,136 @@
         </div>
       </section>
       <!-- section works ================-->
-      <section class="works section">
+      <!-- ===メイン画像 === -->
+      <section class="works section" id="works">
         <h2 class="section-title">
           <span class="section-title-en">Works</span>
           <span class="section-title-ja">作品</span>
         </h2>
-        <div class="wrapper wrapper-s">
-          <div class="image">
-            <img
-              src="assets/image/pic-top-works-selected.webp"
-              alt="朝焼けの海岸"
-              loading="lazy"
-            />
-            <ul class="works-lists grid">
-              <li>
+        <div
+          id="main-carousel"
+          class="splide wrapper wrapper-s"
+          aria-label="お気に入りの写真"
+        >
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works-main.jpg"
+                  alt="朝焼けの海岸"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works02-main.jpg"
+                  alt="熱帯雨林"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works03-main.jpg"
+                  alt="モンスーン地帯"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works04-main.jpg"
+                  alt="雪景色"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works05-main.jpg"
+                  alt="満天の星空"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works06-main.jpg"
+                  alt="切り立った崖"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works07-main.jpg"
+                  alt="嵐の後の空"
+                  loading="lazy"
+                />
+              </li>
+              <li class="splide__slide">
+                <img
+                  src="assets/image/pic-top-works08-main.jpg"
+                  alt="夕焼けの湖"
+                  loading="lazy"
+                />
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- ===サムネイル画像 === -->
+        <div
+          id="thumbnail-carousel"
+          class="splide wrapper wrapper-s"
+          aria-label="サムネイルスライダー。各サムネイルをクリックすると、メインのスライダーが切り替わります"
+        >
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works.jpg"
                   alt="朝焼けの海岸"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works02.jpg"
                   alt="熱帯雨林"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works03.jpg"
                   alt="モンスーン地帯"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works04.jpg"
                   alt="雪景色"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works05.jpg"
                   alt="満天の星空"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works06.jpg"
                   alt="切り立った崖"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works07.jpg"
                   alt="嵐の後の空"
                   loading="lazy"
                 />
               </li>
-              <li>
+              <li class="splide__slide">
                 <img
                   src="assets/image/pic-top-works08.jpg"
                   alt="夕焼けの湖"
@@ -248,13 +321,6 @@
                 />
               </li>
             </ul>
-          </div>
-          <p class="works-text just-before-button">
-            実績や作品は<br class="sp-only" />
-            全てInstagramで公開しています
-          </p>
-          <div class="button">
-            <a href="#">Instagramを見る</a>
           </div>
         </div>
       </section>
