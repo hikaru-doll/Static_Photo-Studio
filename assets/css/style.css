@@ -106,16 +106,13 @@ main
 }
 /* mainvisual ======= */
 .hero {
-  background-image: url(../image/bg-top-kv.webp);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: 50% 50%;
+  position: relative;
   width: 100%;
   height: clamp(31.25rem, 27.875rem + 15vw, 40.625rem);
-  position: relative;
-  @media (width >= 768px) {
-    background-image: url(../image/bg-top-kv-pc.webp);
-  }
+}
+.hero img {
+  width: 100%;
+  height: clamp(31.25rem, 27.875rem + 15vw, 40.625rem);
 }
 .hero-text {
   position: absolute;
@@ -145,6 +142,7 @@ main
 /* profile ===========*/
 .profile img {
   margin-bottom: 24px;
+  height: auto;
 }
 .name {
   font-size: 1.125rem;
@@ -203,6 +201,9 @@ main
   }
   .product-image {
     width: 40%;
+    & img {
+      height: auto;
+    }
   }
   .product-text {
     width: 60%;
@@ -245,6 +246,10 @@ main
 /* awards ============*/
 .awards {
   background-color: var(--color-darkgray);
+}
+.awards img {
+  width: 100%;
+  height: auto;
 }
 .award-title {
   margin: 16px 0 24px;
@@ -321,7 +326,6 @@ footer
 /* -----------------------
 splide works.html
 ------------------------- */
-
 .splide__slide img {
   width: 100%;
   height: 100%;
@@ -331,7 +335,6 @@ splide works.html
 .splide__slide {
   opacity: 0.6;
 }
-
 .splide__slide.is-active {
   opacity: 1;
 }
